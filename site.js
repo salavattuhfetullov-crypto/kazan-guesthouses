@@ -47,7 +47,7 @@ function showGallery(house) {
     filter.setAttribute('aria-pressed', String(filter.dataset.gallery === house));
   }
   // The first four photos form the preview. The full gallery is available in the viewer.
-  const pictures = houses[house].photos.slice(0, 4).map(([id, caption, alt, original]) => {
+  const pictures = houses[house].photos.slice(0, 4).map(([id, caption, alt]) => {
     const figure = document.createElement('figure');
     const button = document.createElement('button');
     const image = document.createElement('img');
@@ -58,8 +58,8 @@ function showGallery(house) {
     button.setAttribute('aria-label', `Открыть фотографию — ${caption.toLowerCase()}`);
     image.loading = 'lazy';
     image.src = `media/${id}.webp`;
-    image.alt = `${alt}${original ? ', ИИ-обработка' : ''}`;
-    label.textContent = `${caption}${original ? ' · ИИ-обработка' : ''}`;
+    image.alt = alt;
+    label.textContent = caption;
     button.append(image);
     figure.append(button, label);
     return figure;
@@ -73,8 +73,8 @@ function showPhoto(index, original = false) {
   const [id, caption, alt, source] = photos[photoIndex];
   showingOriginal = Boolean(original && source);
   lightboxImage.src = `media/${showingOriginal ? source : id}.webp`;
-  lightboxImage.alt = `${alt}${source && !showingOriginal ? ', ИИ-обработка' : ''}`;
-  const version = source ? ` · ${showingOriginal ? 'исходник' : 'ИИ-обработка'}` : '';
+  lightboxImage.alt = alt;
+  const version = showingOriginal ? ' · исходник' : '';
   lightboxCaption.textContent = `${caption} · ${photoIndex + 1} из ${photos.length}${version}`;
   originalToggle.hidden = !source;
   originalToggle.textContent = showingOriginal ? 'Показать улучшенную версию' : 'Показать исходник';
@@ -209,8 +209,8 @@ const experiences = {
   },
   aframe: {
     image: 'aframe-fire-hd',
-    alt: 'Костровая зона A‑frame, ИИ-обработка',
-    caption: 'A‑frame у пруда · ИИ-обработка',
+    alt: 'Костровая зона A‑frame',
+    caption: 'A‑frame у пруда',
     title: 'Ужин на террасе, вечер у костра',
     text: 'На участке есть терраса, мангал и костровая зона с деревянными креслами. В объявлении также указана рыбалка на пруду.',
     items: ['Терраса и мангал', 'Костровая площадка', 'Рыбалка на пруду по условиям владельца'],

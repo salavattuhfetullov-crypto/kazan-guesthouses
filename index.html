@@ -3,115 +3,123 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101f21">
+  <meta name="theme-color" content="#132421">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Демонстрационный сайт загородного отдыха в Татарстане. Дом на Волге в Казани и A‑frame с прудом в Больших Дюртилях.">
-  <meta property="og:title" content="Дома у воды — Казань и Большие Дюртили">
-  <meta property="og:description" content="Два дома для отдыха. Галерея, сравнение и переход к объявлениям.">
-  <meta property="og:image" content="https://salavattuhfetullov-crypto.github.io/kazan-guesthouses/media/river-night.webp">
+  <meta name="description" content="Два дома для отдыха у воды в Татарстане. Дом на Волге в Казани и A‑frame у пруда в Больших Дюртилях. Фотографии, условия и запрос на даты.">
+  <meta property="og:title" content="Дома у воды — ваши выходные в Татарстане">
+  <meta property="og:description" content="Дом на Волге или A‑frame у пруда. Выберите своё место для выходных.">
+  <meta property="og:image" content="https://salavattuhfetullov-crypto.github.io/kazan-guesthouses/media/river-night-hd.webp">
   <title>Дома у воды · Казань и Большие Дюртили</title>
   <link rel="icon" href="media/river-night.webp" type="image/webp">
-  <link rel="preload" href="media/river-night.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <link rel="preload" href="media/river-night-hd.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=structure-2">
+  <script src="site.js?v=structure-2" defer></script>
 </head>
 <body>
   <a class="skip" href="#houses">К выбору дома</a>
-  <div class="dark-header" id="top">
-    <header class="wrap masthead">
-      <a class="wordmark" href="#top" aria-label="Дома у воды — на главную"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>Дома у воды</span></a>
-      <nav aria-label="Навигация по сайту"><a href="#houses">Дома</a><a href="#gallery">Фотографии</a><a href="#location">Как добраться</a></nav>
-      <a class="header-cta" href="#booking">Уточнить даты <span aria-hidden="true">↗</span></a>
-    </header>
-  </div>
-  <main>
-    <div class="dark-intro">
-      <section class="hero wrap" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="hero-location"><span aria-hidden="true"></span>Казань и окрестности</p>
-          <h1 id="hero-title">Выходные<br><em>у воды.</em></h1>
-          <p class="hero-intro">Семейный дом на Волге или A‑frame с прудом. Два места для короткой поездки по Татарстану.</p>
-          <a class="button primary" href="#houses">Выбрать дом <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="hero-media">
-          <figure class="hero-figure">
-            <img class="hero-image" src="media/river-night.webp" fetchpriority="high" width="457" height="337" alt="Деревянный дом на полуострове Локомотив, освещённый гирляндами, отражается в Волге">
-            <figcaption class="hero-label"><span class="label-type">Дом на Волге</span><span>Полуостров Локомотив · Казань</span></figcaption>
-          </figure>
-          <a href="#aframe" class="inset"><img src="media/aframe-house.webp" width="231" height="340" alt="А‑фрейм с панорамным фасадом"><span>A‑frame<br><small>Большие Дюртили</small></span><b aria-hidden="true">↗</b></a>
-        </div>
-      </section>
-      <div class="wrap intro-strip"><span>Казань · 8 гостей</span><i></i><span>Большие Дюртили · 4 гостя</span><p>Посуточная аренда</p></div>
+  <header class="masthead" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Дома у воды — на главную"><span class="brand-symbol" aria-hidden="true">≈</span>Дома у воды</a>
+      <nav class="desktop-nav" aria-label="Основная навигация"><a href="#about">О местах</a><a href="#houses">Дома</a><a href="#experience">Отдых</a><a href="#gallery">Фотографии</a><a href="#faq">Условия</a></nav>
+      <a class="header-cta" href="#booking">Выбрать даты <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Меню <span aria-hidden="true">☰</span></button>
     </div>
+    <nav id="mobile-menu" class="mobile-nav wrap" aria-label="Мобильная навигация" hidden><a href="#about">О местах</a><a href="#houses">Дома</a><a href="#experience">Отдых</a><a href="#gallery">Фотографии</a><a href="#faq">Условия</a><a href="#location">Как добраться</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="media/river-night-hd.webp" width="1672" height="941" fetchpriority="high" alt="Деревянный дом на Волге с вечерней подсветкой. Изображение улучшено с помощью ИИ.">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-content">
+        <p class="eyebrow">Казань и окрестности · посуточная аренда</p>
+        <h1 id="hero-title">Ваши выходные<br><span>у воды.</span></h1>
+        <p class="hero-intro">Дом на Волге для семьи.<br>A‑frame у пруда для поездки за город.</p>
+        <div class="hero-actions"><a class="button primary" href="#houses">Выбрать свой дом <span aria-hidden="true">↓</span></a><a class="quiet-link" href="#gallery">Посмотреть фотографии ↗</a></div>
+      </div>
+      <div class="wrap hero-bottom"><span>На фото · Дом на Волге, Казань</span><button class="image-source" type="button" data-open-original="river-night">ИИ-обработка · исходник ↗</button></div>
+    </section>
 
-  <div class="paper">
-    <section class="wrap content" id="houses" aria-labelledby="houses-title">
-      <div class="section-intro"><div><p class="eyebrow">Сравните дома</p><h2 id="houses-title">На Волге <em>или у пруда</em></h2></div><p>Большой дом для семейной поездки. Компактный A‑frame для выходных за городом.</p></div>
+    <section class="wrap section about" id="about" aria-labelledby="about-title">
+      <div class="section-intro reveal"><div><p class="eyebrow">Место для вашей поездки</p><h2 id="about-title">Два дома.<br><span>Два настроения.</span></h2></div><div class="intro-copy"><p>Остаться в Казани и провести вечер на террасе у Волги. Или поехать за город — к пруду, соснам и костровой площадке.</p><p>Здесь собраны два варианта отдыха. Сравните дома и выберите тот, который подходит вашей компании.</p><a class="text-link" href="#houses">Познакомиться с домами ↓</a></div></div>
+      <figure class="about-photo reveal"><img src="media/river-bank-original.webp" width="1024" height="768" loading="lazy" alt="Реальная фотография дома на Волге, воды и причала"><figcaption>Дом на Волге · полуостров Локомотив</figcaption></figure>
+    </section>
+
+    <section class="soft-band" id="houses" aria-labelledby="houses-title"><div class="wrap section">
+      <div class="section-intro reveal"><div><p class="eyebrow">Проживание</p><h2 id="houses-title">Какой дом <span>ваш?</span></h2></div><p>Площадь, вместимость и условия —<br>у каждого дома свои.</p></div>
       <div class="house-grid">
-        <article class="house" id="river">
-          <div class="house-photo"><img src="media/river-bank.webp" loading="lazy" width="472" height="337" alt="Вид на дом на Волге с причала"></div>
-          <div class="house-body"><p class="eyebrow">Казань · Локомотив</p><h3>Дом на Волге</h3><p class="house-description">Двухэтажный деревянный дом с террасой у воды. На территории баня, беседка и мангальная зона.</p>
+        <article class="house reveal" id="river">
+          <div class="house-photo"><img src="media/river-night-hd.webp" loading="lazy" width="1672" height="941" alt="Вечерний фасад дома на Волге, ИИ-обработка"><span class="photo-credit">Фото с ИИ-обработкой</span></div>
+          <div class="house-body"><p class="eyebrow">Казань · полуостров Локомотив</p><h3>Дом на Волге</h3><p class="house-description">Двухэтажный деревянный дом с террасой у воды. На территории баня, беседка и мангальная зона.</p>
             <ul class="specs" aria-label="Характеристики дома на Волге"><li>100 м²</li><li>До 8 гостей</li><li>2 спальни</li></ul>
-            <details class="house-details"><summary>Оснащение и условия</summary><dl><div><dt>Участок</dt><dd>15 соток</dd></div><div><dt>Парковка</dt><dd>3 места</dd></div><div><dt>Заезд и выезд</dt><dd>С 15:00 и до 12:00</dd></div></dl></details>
-            <div class="house-bottom"><div><strong>от 12 000 ₽</strong><small>за сутки по объявлению</small></div><a class="line-button" href="#booking" data-book="river">Выбрать даты <span aria-hidden="true">↗</span></a></div>
+            <details class="house-details"><summary>Оснащение и условия</summary><dl><div><dt>Кухня</dt><dd>Холодильник, плита, посуда</dd></div><div><dt>Участок</dt><dd>15 соток</dd></div><div><dt>Парковка</dt><dd>3 места</dd></div><div><dt>Заезд и выезд</dt><dd>С 15:00 и до 12:00</dd></div></dl><a class="text-link" href="#gallery" data-see-gallery="river">Фотографии дома ↗</a></details>
+            <div class="house-bottom"><div><strong>от 12 000 ₽</strong><small>за сутки по объявлению</small></div><a class="line-button" href="#booking" data-book="river">Выбрать даты ↗</a></div>
           </div>
         </article>
-        <article class="house" id="aframe">
-          <div class="house-photo collage"><img src="media/aframe-house.webp" loading="lazy" width="231" height="340" alt="Фасад A‑frame в Больших Дюртилях"><img src="media/aframe-fire.webp" loading="lazy" width="469" height="338" alt="Костровая площадка с креслами и соснами"></div>
-          <div class="house-body"><p class="eyebrow">Пестречинский район</p><h3>A‑frame у пруда</h3><p class="house-description">Треугольный дом с панорамными окнами. Во дворе есть костровая зона и мангал, а в объявлении указана рыбалка на пруду.</p>
+        <article class="house reveal" id="aframe">
+          <div class="house-photo aframe-photo"><img src="media/aframe-house-hd.webp" loading="lazy" width="1029" height="1528" alt="Фасад A‑frame с костровой зоной, ИИ-обработка"><span class="photo-credit">Фото с ИИ-обработкой</span></div>
+          <div class="house-body"><p class="eyebrow">Большие Дюртили · Пестречинский район</p><h3>A‑frame у пруда</h3><p class="house-description">Дом с панорамными окнами и террасой. На участке есть место для костра и мангал, а в объявлении указана рыбалка на пруду.</p>
             <ul class="specs" aria-label="Характеристики A‑frame"><li>40 м²</li><li>До 4 гостей</li><li>Участок 10 соток</li></ul>
-            <details class="house-details"><summary>Оснащение и условия</summary><dl><div><dt>Парковка</dt><dd>4 места</dd></div><div><dt>Заезд и выезд</dt><dd>С 15:00 и до 12:00</dd></div><div><dt>Правила участка</dt><dd>Шуметь нельзя</dd></div></dl></details>
-            <div class="house-bottom"><div><strong>от 10 400 ₽</strong><small>за сутки по объявлению</small></div><a class="line-button" href="#booking" data-book="aframe">Выбрать даты <span aria-hidden="true">↗</span></a></div>
+            <details class="house-details"><summary>Оснащение и условия</summary><dl><div><dt>На участке</dt><dd>Терраса, мангал, костровая зона</dd></div><div><dt>Парковка</dt><dd>4 места</dd></div><div><dt>Заезд и выезд</dt><dd>С 15:00 и до 12:00</dd></div><div><dt>Правила участка</dt><dd>Шуметь нельзя</dd></div></dl><a class="text-link" href="#gallery" data-see-gallery="aframe">Фотографии дома ↗</a></details>
+            <div class="house-bottom"><div><strong>от 10 400 ₽</strong><small>за сутки по объявлению</small></div><a class="line-button" href="#booking" data-book="aframe">Выбрать даты ↗</a></div>
           </div>
         </article>
       </div>
+      <p class="section-note">Цены приведены по присланным объявлениям. Итоговая стоимость зависит от дат и условий владельца.</p>
+    </div></section>
+
+    <section class="wrap section" id="experience" aria-labelledby="experience-title">
+      <div class="section-intro reveal"><div><p class="eyebrow">За пределами дома</p><h2 id="experience-title">Планы <span>на выходные.</span></h2></div><div class="filters" aria-label="Выбрать место отдыха"><button type="button" data-experience="river" aria-pressed="true">У Волги</button><button type="button" data-experience="aframe" aria-pressed="false">У пруда</button></div></div>
+      <div class="experience-layout reveal"><figure class="experience-media"><img id="experience-image" src="media/river-terrace-original.webp" width="576" height="768" loading="lazy" alt="Терраса дома на Волге"><figcaption id="experience-caption">Дом на Волге · реальная фотография</figcaption></figure><div class="experience-copy" id="experience-copy"><h3>Вечер с видом на Волгу</h3><p>Терраса выходит к воде. На территории можно собраться в беседке и приготовить ужин на мангале.</p><ul><li>Терраса у воды</li><li>Баня на территории</li><li>Беседка и мангальная зона</li></ul><p class="small-copy">Условия и стоимость бани уточняйте при бронировании.</p><a class="text-link" href="#booking" data-book="river">Выбрать даты для этого дома ↗</a></div></div>
     </section>
 
-    <section class="gallery-band" id="gallery" aria-labelledby="gallery-title">
-      <div class="wrap content"><div class="section-intro gallery-head"><div><p class="eyebrow">Фотографии из объявлений</p><h2 id="gallery-title">Внутри <em>и снаружи</em></h2></div><div class="filters" aria-label="Выбрать дом для просмотра"><button type="button" data-gallery="river" aria-pressed="true">Дом на Волге</button><button type="button" data-gallery="aframe" aria-pressed="false">A‑frame</button></div></div>
-        <div class="gallery-grid" id="gallery-images">
-          <figure><button type="button" class="photo" data-photo="river-bank"><img src="media/river-bank.webp" width="472" height="337" loading="lazy" alt="Дом на Волге со стороны причала"></button><figcaption>Дом с воды</figcaption></figure>
-          <figure><button type="button" class="photo" data-photo="river-terrace"><img src="media/river-terrace.webp" width="232" height="340" loading="lazy" alt="Терраса с видом на Волгу"></button><figcaption>Терраса</figcaption></figure>
-          <figure><button type="button" class="photo" data-photo="river-room"><img src="media/river-room.webp" width="235" height="337" loading="lazy" alt="Спальня с деревянными стенами"></button><figcaption>Спальня</figcaption></figure>
-          <figure><button type="button" class="photo" data-photo="river-sauna"><img src="media/river-sauna.webp" width="233" height="343" loading="lazy" alt="Парная с деревянной отделкой"></button><figcaption>Баня</figcaption></figure>
-        </div>
+    <section class="dark-band" id="gallery" aria-labelledby="gallery-title"><div class="wrap section">
+      <div class="section-intro reveal"><div><p class="eyebrow">Галерея</p><h2 id="gallery-title">Загляните <span>внутрь.</span></h2></div><div class="filters" aria-label="Выбрать дом для просмотра"><button type="button" data-gallery="river" aria-pressed="true">Дом на Волге</button><button type="button" data-gallery="aframe" aria-pressed="false">A‑frame</button></div></div>
+      <div class="gallery-grid" id="gallery-images">
+        <figure><button type="button" class="photo" data-photo="river-night-hd"><img src="media/river-night-hd.webp" width="1672" height="941" loading="lazy" alt="Дом на Волге вечером, ИИ-обработка"></button><figcaption>Вечер у воды · ИИ-обработка</figcaption></figure>
+        <figure><button type="button" class="photo" data-photo="river-bank-original"><img src="media/river-bank-original.webp" width="1024" height="768" loading="lazy" alt="Реальное фото дома со стороны причала"></button><figcaption>Дом с воды</figcaption></figure>
+        <figure><button type="button" class="photo" data-photo="river-living-original"><img src="media/river-living-original.webp" width="1024" height="768" loading="lazy" alt="Гостиная с обеденным столом"></button><figcaption>Гостиная</figcaption></figure>
+        <figure><button type="button" class="photo" data-photo="river-kitchen-original"><img src="media/river-kitchen-original.webp" width="576" height="768" loading="lazy" alt="Кухня в деревянном доме"></button><figcaption>Кухня</figcaption></figure>
+      </div>
+      <div class="gallery-bottom"><p>В улучшенных кадрах можно переключиться на исходник.</p><button class="quiet-link" type="button" id="view-all-photos">Открыть все фотографии ↗</button></div>
+    </div></section>
+
+    <section class="wrap section faq-layout" id="faq" aria-labelledby="faq-title">
+      <div class="reveal"><p class="eyebrow">Перед поездкой</p><h2 id="faq-title">Всё <span>по порядку.</span></h2><p class="faq-intro">Основные условия для планирования отдыха.</p></div>
+      <div class="faq-list reveal">
+        <details><summary>Во сколько можно заехать и выехать?</summary><p>В обоих объявлениях указаны заезд с 15:00 и выезд до 12:00. Возможность другого времени согласуйте с владельцем.</p></details>
+        <details><summary>На сколько гостей рассчитаны дома?</summary><p>Дом на Волге рассчитан на компанию до 8 человек. A‑frame у пруда — до 4 человек.</p></details>
+        <details><summary>Как узнать свободные даты и точную цену?</summary><p>Выберите дом и даты в форме ниже. Сайт подготовит сообщение для владельца. Скопируйте его, откройте объявление и уточните доступность и итоговую стоимость.</p></details>
+        <details><summary>Можно ли с питомцами и детьми?</summary><p>Условия проживания с детьми и питомцами согласуйте с владельцем выбранного дома до бронирования.</p></details>
+        <details><summary>Что входит в стоимость?</summary><p>Состав услуг, условия пользования баней, мангалом и другими удобствами, размер залога и предоплату уточняйте в объявлении и у владельца на выбранные даты.</p></details>
+        <details><summary>Можно ли устроить шумный праздник?</summary><p>В объявлении A‑frame указано, что шуметь на участке нельзя. Формат поездки и правила для вашей компании заранее обсудите с владельцем каждого дома.</p></details>
       </div>
     </section>
 
-    <section class="wrap content location" id="location" aria-labelledby="location-title">
-      <div class="section-intro"><div><p class="eyebrow">Адреса</p><h2 id="location-title">Две точки <em>на карте</em></h2></div><p>Маршрут к каждому дому открывается отдельно.</p></div>
-      <div class="locations">
-        <article><span>Дом на Волге</span><p>Казань, полуостров Локомотив, 12</p><a href="https://yandex.ru/maps/org/gostevoy_dom/20965857999/" target="_blank" rel="noopener noreferrer">Открыть на карте ↗</a></article>
-        <article><span>A‑frame у пруда</span><p>Большие Дюртили, Кооперативная улица, 97</p><a href="https://yandex.ru/maps/?text=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5%20%D0%94%D1%8E%D1%80%D1%82%D0%B8%D0%BB%D0%B8%20%D0%9A%D0%BE%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%2097" target="_blank" rel="noopener noreferrer">Открыть на карте ↗</a></article>
-      </div>
-    </section>
-  </div>
-
-  <section class="booking" id="booking" aria-labelledby="booking-title">
-    <div class="wrap booking-layout">
-      <div class="booking-copy"><p class="eyebrow">Заезд после 15:00 · выезд до 12:00</p><h2 id="booking-title">Когда <em>поедем?</em></h2><p>Выберите дом, даты и число гостей. Актуальная цена и правила бронирования указаны в объявлении.</p><div class="booking-notice">На этой странице можно подготовить запрос. Бронь и оплата оформляются на площадке объявления.</div></div>
+    <section class="booking" id="booking" aria-labelledby="booking-title"><div class="wrap section booking-layout">
+      <div class="booking-copy reveal"><p class="eyebrow">Планируем поездку</p><h2 id="booking-title">Когда <span>поедем?</span></h2><p>Один шаг до разговора о ваших выходных. Выберите дом и даты — подготовим текст запроса.</p><ol class="booking-steps"><li>Выберите дом и гостей</li><li>Укажите заезд и выезд</li><li>Отправьте запрос в объявлении</li></ol><p class="small-copy">Наличие мест и окончательную цену подтверждает владелец. Бронирование и оплата оформляются на площадке объявления.</p></div>
       <form class="booking-form" id="booking-form">
         <div class="field full"><label for="house">Где остановимся</label><select name="house" id="house"><option value="river">Дом на Волге · до 8 гостей</option><option value="aframe">A‑frame у пруда · до 4 гостей</option></select></div>
         <div class="field"><label for="arrival">Заезд</label><input id="arrival" name="arrival" type="date" required></div>
         <div class="field"><label for="departure">Выезд</label><input id="departure" name="departure" type="date" required></div>
         <div class="field full"><label for="guests">Гости</label><select id="guests" name="guests"><option value="1">1 гость</option><option value="2" selected>2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option><option value="5">5 гостей</option><option value="6">6 гостей</option><option value="7">7 гостей</option><option value="8">8 гостей</option></select></div>
         <button class="button primary full" type="submit">Подготовить запрос <span aria-hidden="true">↗</span></button>
-        <div class="result full" id="booking-result" hidden><label for="booking-text">Сообщение для хозяина</label><textarea id="booking-text" rows="3" readonly></textarea><button type="button" class="text-button" id="copy-request">Скопировать текст</button></div>
+        <div class="result full" id="booking-result" hidden><label for="booking-text">Сообщение для владельца</label><textarea id="booking-text" rows="4" readonly></textarea><button type="button" class="text-button" id="copy-request">Скопировать текст</button></div>
         <p id="form-status" class="full" role="status" aria-live="polite"></p>
         <a class="listing-link full" id="listing-link" href="https://avito.ru/kazan/doma_dachi_kottedzhi/dom_100_m_1659635096" target="_blank" rel="noopener noreferrer">Открыть объявление на Авито ↗</a>
         <a class="listing-link full" id="river-alternate" href="https://kazan.sutochno.ru/1959246" target="_blank" rel="noopener noreferrer">Дом на Волге на Суточно.ру ↗</a>
         <noscript><a class="listing-link" href="https://avito.ru/pestretsy/doma_dachi_kottedzhi/dom_40_m_7648264896">A‑frame на Авито ↗</a></noscript>
       </form>
-    </div>
-  </section>
-  </main>
+    </div></section>
 
-  <footer class="footer"><div class="wrap"><a href="#top">Дома у воды</a><p>Демонстрационный сайт · фотографии и параметры из объявлений</p><a href="#top" class="to-top">Наверх ↑</a></div></footer>
-  <dialog class="lightbox" aria-label="Просмотр фотографии">
-    <button class="gallery-close" type="button" aria-label="Закрыть">×</button>
-    <button class="gallery-previous" type="button" aria-label="Предыдущая фотография">‹</button>
-    <figure><img alt=""><figcaption></figcaption></figure>
-    <button class="gallery-next" type="button" aria-label="Следующая фотография">›</button>
-  </dialog>
+    <section class="wrap section location" id="location" aria-labelledby="location-title">
+      <div class="section-intro reveal"><div><p class="eyebrow">Как добраться</p><h2 id="location-title">Две точки <span>на карте.</span></h2></div><p>Сохраните маршрут<br>к выбранному дому.</p></div>
+      <div class="locations"><article class="reveal"><span>Дом на Волге</span><h3>Казань</h3><p>Полуостров Локомотив, 12</p><a class="text-link" href="https://yandex.ru/maps/org/gostevoy_dom/20965857999/" target="_blank" rel="noopener noreferrer">Построить маршрут ↗</a></article><article class="reveal"><span>A‑frame у пруда</span><h3>Большие Дюртили</h3><p>Кооперативная улица, 97</p><a class="text-link" href="https://yandex.ru/maps/?text=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5%20%D0%94%D1%8E%D1%80%D1%82%D0%B8%D0%BB%D0%B8%20%D0%9A%D0%BE%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%2097" target="_blank" rel="noopener noreferrer">Построить маршрут ↗</a></article></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="wordmark" href="#top">Дома у воды</a><p>Демонстрационная концепция · данные из объявлений</p><button type="button" class="quiet-link" id="cookie-settings">Cookie и данные</button><a class="quiet-link" href="#top">Наверх ↑</a></div></footer>
+  <div class="booking-dock"><span>Ваши выходные у воды</span><a href="#booking">Выбрать даты <span aria-hidden="true">↗</span></a></div>
+  <aside class="cookie-notice" id="cookie-notice" aria-labelledby="cookie-title" hidden><div><h2 id="cookie-title">Cookie для вашего удобства</h2><p>Сохраняем выбранный дом и факт закрытия этого сообщения в вашем браузере.</p></div><div class="cookie-actions"><button class="text-button" id="cookie-details" type="button">Подробнее</button><button class="button primary" id="cookie-accept" type="button">Понятно</button></div></aside>
+  <dialog class="privacy-dialog" aria-labelledby="privacy-title"><button class="dialog-close" type="button" aria-label="Закрыть сведения о cookie">×</button><h2 id="privacy-title">Cookie и данные</h2><p>Cookie <code>dvu_notice</code> запоминает закрытие уведомления на год. Выбранный дом хранится в локальном хранилище браузера под ключом <code>dvu.house</code>.</p><p>Даты и текст запроса обрабатываются на этой странице в вашем браузере. Для связи с владельцем вы копируете текст и переходите на площадку объявления.</p><p>Переходы на Авито, Суточно.ру и Яндекс Карты открывают внешние сайты со своими правилами обработки данных.</p><button class="text-button" type="button" id="reset-settings">Сбросить сохранённые настройки</button></dialog>
+  <dialog class="lightbox" aria-label="Просмотр фотографии"><button class="gallery-close" type="button" aria-label="Закрыть">×</button><button class="gallery-previous" type="button" aria-label="Предыдущая фотография">‹</button><figure><img alt=""><figcaption></figcaption><button type="button" class="quiet-link original-toggle" hidden>Показать исходник</button></figure><button class="gallery-next" type="button" aria-label="Следующая фотография">›</button></dialog>
 </body>
 </html>

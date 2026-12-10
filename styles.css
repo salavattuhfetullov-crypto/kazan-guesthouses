@@ -85,7 +85,7 @@ h1 em, .booking h2 em { color: var(--gold); }
 .content { padding-block: clamp(57px, 7vw, 107px); }
 .section-intro { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: clamp(26px, 4vw, 45px); }
 .section-intro .eyebrow, .house .eyebrow { color: #526457; }
-h2 { font-size: clamp(41px, 5.7vw, 79px); letter-spacing: -.065em; line-height: 1.045; margin-top: 10px; }
+h2 { font-size: clamp(41px, 5.7vw, 79px); letter-spacing: -.045em; line-height: 1.045; margin-top: 10px; }
 .paper h2 em { color: #547060; }
 .section-intro > p { max-width: 315px; color: var(--muted); line-height: 1.6; margin-bottom: 2px; }
 .house-grid, .locations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 34px); }
@@ -98,8 +98,13 @@ h2 { font-size: clamp(41px, 5.7vw, 79px); letter-spacing: -.065em; line-height: 
 .house-body { display: flex; flex-direction: column; flex: 1; padding: clamp(20px, 3vw, 36px); }
 h3 { margin-top: 8px; font-size: clamp(30px, 3.2vw, 53px); letter-spacing: -.051em; line-height: 1.08; }
 .house-description { margin-top: 13px; color: var(--muted); line-height: 1.62; max-width: 470px; }
-.specs { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin: 19px 0 24px; padding: 0; }
+.specs { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin: 19px 0 9px; padding: 0; }
 .specs li { padding: 6px 9px; border: 1px solid #d5dacd; border-radius: 3px; background: #edf0e7; color: #384d42; font-size: 12px; }
+.house-details { margin-bottom: 13px; font-size: 14px; color: var(--muted); }
+.house-details summary { width: fit-content; padding: 9px 0; cursor: pointer; }
+.house-details dl { margin: 1px 0 8px; }
+.house-details dl div { display: flex; justify-content: space-between; gap: 8px 15px; padding: 6px 0; border-top: 1px solid #dedacc; }
+.house-details dd { margin: 0; text-align: right; color: var(--ink); }
 .house-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: auto; }
 .house-bottom strong { display: block; font-size: clamp(17px, 2vw, 25px); letter-spacing: -.03em; }
 .house-bottom small { font-size: 12px; color: var(--muted); }
